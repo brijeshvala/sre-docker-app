@@ -1,0 +1,26 @@
+
+Defulat App
+http://localhost:8050/
+Jenkins
+http://localhost:8051/loginError
+brijesh@ulinux:~/Documents/sre-docker-app$ docker exec jenkins cat /var/jenkins_home/secrets/initialAdminPassword
+88ba92611b3743c3a8964e09c9e3208e
+brijesh@ulinux:~/Documents/sre-docker-app$ docker logs jenkins 2>&1 | grep -A 2 "Jenkins initial setup is required"
+[LF]> Jenkins initial setup is required. An admin user has been created and a password generated.
+[LF]> Please use the following password to proceed to installation:
+[LF]> 
+brijesh@ulinux:~/Documents/sre-docker-app$ docker logs jenkins 2>&1 | grep -A 2 "Jenkins initial setup is required"
+[LF]> Jenkins initial setup is required. An admin user has been created and a password generated.
+[LF]> Please use the following password to proceed to installation:
+[LF]> 
+
+Grafana
+http://localhost:3010/
+Promethus
+http://localhost:9090/
+or
+http://localhost:9090/targets
+
+Uptime Kuma
+http://localhost:3001/dashboard
+
